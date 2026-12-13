@@ -56,7 +56,7 @@ docker push dimakpc/custom-nginx:1.0.0
 
 **Результат:** собственный образ Nginx с тегом `1.0.0` опубликован в Docker Hub.
 
-**Ссылка на репозиторий:** [dimakpc/custom-nginx](https://hub.docker.com/r/dimakpc/custom-nginx/general).
+**Ссылка на репозиторий:** [dimakpc/custom-nginx](https://hub.docker.com/repository/docker/dimakpc/custom-nginx/general).
 
 ## Задача 2. Запуск контейнера и проброс портов
 
